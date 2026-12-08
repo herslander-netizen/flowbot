@@ -11,3 +11,6 @@ Não fundir com o Flow de agenda, não usar dados reais em demonstração, não 
 
 ---
 Inventário documental de 08/12/2026. Nome sugerido e prioridades não são decisões executadas; evidências de código não substituem testes de produção.
+
+## Candidata de integração
+PR #17 (https://github.com/herslander-netizen/flowbot/pull/17) declara consolidar PRs #1–#16 e está em rascunho. Comparação de ancestralidade confirma que feat/flowbot-homologacao contém feat/flowbot-fase-f-premium (64 commits adicionais, 0 atrás) e feat/flowbot-conexao-whatsapp (74 adicionais, 0 atrás). Há 17 PRs anteriores abertos em rascunho. Revisar a candidata antes de integrar; confirmar cobertura dos demais PRs, especialmente segurança, não contatar, CSV e API; testes E2E e revisão de interface obrigatórios. Não fechar PRs nem apagar branches sem confirmar equivalência.
